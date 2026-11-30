@@ -1,20 +1,20 @@
 {
   "id": "visualizacion-tableros-recursos",
-  "fileName": "VISUALIZACIÓN tableros recursos (14).xlsx",
+  "fileName": "VISUALIZACIÓN tableros recursos (15).xlsx",
   "sheets": {
     "Móviles": {
       "type": "movilesEquipamiento",
-      "fileName": "VISUALIZACIÓN tableros recursos (14).xlsx",
+      "fileName": "VISUALIZACIÓN tableros recursos (15).xlsx",
       "sourceSheetName": "Moviles",
-      "fechaCarga": "2026-11-25",
-      "fechaCargaLabel": "25 de noviembre de 2026",
+      "fechaCarga": "2026-11-30",
+      "fechaCargaLabel": "30 de noviembre de 2026",
       "resumen": {
-        "activos": 264,
+        "activos": 263,
         "enReparacion": 0,
-        "fueraDeServicio": 68,
-        "totalMoviles": 332,
+        "fueraDeServicio": 75,
+        "totalMoviles": 338,
         "chalecos": 556,
-        "porcentajeOperatividad": 79.51807228915662
+        "porcentajeOperatividad": 77.81065088757396
       },
       "movilesPorZona": [
         {
@@ -28,9 +28,9 @@
         {
           "zona": "Sur",
           "name": "Sur",
-          "activos": 127,
+          "activos": 126,
           "enReparacion": 0,
-          "fueraDeServicio": 15,
+          "fueraDeServicio": 16,
           "total": 142
         }
       ],
@@ -50,9 +50,9 @@
         {
           "cuadrante": "1",
           "name": "1",
-          "activos": 19,
+          "activos": 18,
           "enReparacion": 0,
-          "fueraDeServicio": 5,
+          "fueraDeServicio": 6,
           "total": 24
         },
         {
@@ -82,17 +82,17 @@
         {
           "cuadrante": "5",
           "name": "5",
-          "activos": 26,
+          "activos": 25,
           "enReparacion": 0,
-          "fueraDeServicio": 3,
+          "fueraDeServicio": 4,
           "total": 29
         },
         {
           "cuadrante": "6",
           "name": "6",
-          "activos": 33,
+          "activos": 34,
           "enReparacion": 0,
-          "fueraDeServicio": 3,
+          "fueraDeServicio": 2,
           "total": 36
         },
         {
@@ -166,9 +166,9 @@
         {
           "distrito": "2",
           "name": "2",
-          "activos": 19,
+          "activos": 18,
           "enReparacion": 0,
-          "fueraDeServicio": 5,
+          "fueraDeServicio": 6,
           "total": 24
         },
         {
@@ -182,17 +182,17 @@
         {
           "distrito": "4",
           "name": "4",
-          "activos": 18,
+          "activos": 19,
           "enReparacion": 0,
-          "fueraDeServicio": 1,
+          "fueraDeServicio": 0,
           "total": 19
         },
         {
           "distrito": "5",
           "name": "5",
-          "activos": 12,
+          "activos": 11,
           "enReparacion": 0,
-          "fueraDeServicio": 3,
+          "fueraDeServicio": 4,
           "total": 15
         },
         {
@@ -230,9 +230,9 @@
         {
           "distrito": "10",
           "name": "10",
-          "activos": 8,
+          "activos": 7,
           "enReparacion": 0,
-          "fueraDeServicio": 0,
+          "fueraDeServicio": 1,
           "total": 8
         },
         {
@@ -326,9 +326,9 @@
         {
           "distrito": "22",
           "name": "22",
-          "activos": 6,
+          "activos": 7,
           "enReparacion": 0,
-          "fueraDeServicio": 3,
+          "fueraDeServicio": 2,
           "total": 9
         },
         {
@@ -537,8 +537,8 @@
           "name": "División Personal y Logistica",
           "activos": 6,
           "enReparacion": 0,
-          "fueraDeServicio": 32,
-          "total": 38
+          "fueraDeServicio": 38,
+          "total": 44
         },
         {
           "dependencia": "E.P.A.T.",
@@ -588,7 +588,7 @@
     },
     "Personal": {
       "type": "personalOperativo",
-      "fileName": "VISUALIZACIÓN tableros recursos (14).xlsx",
+      "fileName": "VISUALIZACIÓN tableros recursos (15).xlsx",
       "sourceSheetName": "Personal",
       "fechaCarga": "2026-11-05",
       "fechaCargaLabel": "05 de noviembre de 2026",

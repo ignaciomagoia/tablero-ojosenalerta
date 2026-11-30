@@ -1,6 +1,6 @@
 {
   "id": "tablero-totales",
-  "fileName": "Tablero totales  (4).xlsx",
+  "fileName": "Tablero totales  (1).xlsx",
   "sheets": {
     "Alertas - Positivos - Aprehendi": {
       "columns": [
@@ -18,8 +18,8 @@
           "anio": 2024,
           "mes": "Octubre",
           "totalAlertas": 51,
-          "totalPositivos": 3,
-          "porcentajePositivos": 5.88,
+          "totalPositivos": 6,
+          "porcentajePositivos": 11.76,
           "aprehendidos": 2,
           "elementosSecuestrados": 2,
           "fechaOrden": "2024-10"
@@ -78,8 +78,8 @@
           "anio": 2025,
           "mes": "Abril",
           "totalAlertas": 946,
-          "totalPositivos": 163,
-          "porcentajePositivos": 17.23,
+          "totalPositivos": 158,
+          "porcentajePositivos": 16.7,
           "aprehendidos": 57,
           "elementosSecuestrados": 5,
           "fechaOrden": "2025-04"
@@ -88,8 +88,8 @@
           "anio": 2025,
           "mes": "Mayo",
           "totalAlertas": 1355,
-          "totalPositivos": 150,
-          "porcentajePositivos": 11.07,
+          "totalPositivos": 179,
+          "porcentajePositivos": 13.21,
           "aprehendidos": 57,
           "elementosSecuestrados": 13,
           "fechaOrden": "2025-05"
@@ -98,8 +98,8 @@
           "anio": 2025,
           "mes": "Junio",
           "totalAlertas": 1767,
-          "totalPositivos": 228,
-          "porcentajePositivos": 12.9,
+          "totalPositivos": 238,
+          "porcentajePositivos": 13.47,
           "aprehendidos": 68,
           "elementosSecuestrados": 6,
           "fechaOrden": "2025-06"
@@ -108,8 +108,8 @@
           "anio": 2025,
           "mes": "Julio",
           "totalAlertas": 2219,
-          "totalPositivos": 236,
-          "porcentajePositivos": 10.64,
+          "totalPositivos": 245,
+          "porcentajePositivos": 11.04,
           "aprehendidos": 63,
           "elementosSecuestrados": 6,
           "fechaOrden": "2025-07"
@@ -118,8 +118,8 @@
           "anio": 2025,
           "mes": "Agosto",
           "totalAlertas": 3409,
-          "totalPositivos": 321,
-          "porcentajePositivos": 9.42,
+          "totalPositivos": 328,
+          "porcentajePositivos": 9.62,
           "aprehendidos": 98,
           "elementosSecuestrados": 3,
           "fechaOrden": "2025-08"
@@ -170,8 +170,8 @@
           "totalAlertas": 5105,
           "totalPositivos": 234,
           "porcentajePositivos": 4.34,
-          "aprehendidos": null,
-          "elementosSecuestrados": null,
+          "aprehendidos": 162,
+          "elementosSecuestrados": 356,
           "fechaOrden": "2026-01"
         },
         {
@@ -180,8 +180,8 @@
           "totalAlertas": 5147,
           "totalPositivos": 222,
           "porcentajePositivos": 4.12,
-          "aprehendidos": null,
-          "elementosSecuestrados": null,
+          "aprehendidos": 135,
+          "elementosSecuestrados": 293,
           "fechaOrden": "2026-02"
         },
         {
@@ -190,8 +190,8 @@
           "totalAlertas": 5886,
           "totalPositivos": 192,
           "porcentajePositivos": 3.56,
-          "aprehendidos": null,
-          "elementosSecuestrados": null,
+          "aprehendidos": 145,
+          "elementosSecuestrados": 471,
           "fechaOrden": "2026-03"
         },
         {
@@ -200,8 +200,8 @@
           "totalAlertas": 5688,
           "totalPositivos": 188,
           "porcentajePositivos": 3.49,
-          "aprehendidos": null,
-          "elementosSecuestrados": null,
+          "aprehendidos": 134,
+          "elementosSecuestrados": 505,
           "fechaOrden": "2026-04"
         },
         {
@@ -210,8 +210,8 @@
           "totalAlertas": 5815,
           "totalPositivos": 171,
           "porcentajePositivos": 3.17,
-          "aprehendidos": null,
-          "elementosSecuestrados": null,
+          "aprehendidos": 120,
+          "elementosSecuestrados": 435,
           "fechaOrden": "2026-05"
         },
         {
@@ -233,6 +233,36 @@
           "aprehendidos": 120,
           "elementosSecuestrados": 446,
           "fechaOrden": "2026-07"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "totalAlertas": 9074,
+          "totalPositivos": 290,
+          "porcentajePositivos": 5.38,
+          "aprehendidos": 168,
+          "elementosSecuestrados": 555,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "totalAlertas": 9849,
+          "totalPositivos": 348,
+          "porcentajePositivos": 6.46,
+          "aprehendidos": 193,
+          "elementosSecuestrados": 565,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "totalAlertas": 11008,
+          "totalPositivos": 406,
+          "porcentajePositivos": 7.54,
+          "aprehendidos": 224,
+          "elementosSecuestrados": 711,
+          "fechaOrden": "2026-10"
         }
       ],
       "metadata": {
@@ -321,8 +351,8 @@
           "persecucion": 85,
           "codigo107": 9,
           "whatsapp": 299,
-          "radio": 172,
-          "videovigilancia": 3,
+          "radio": 0,
+          "videovigilancia": 172,
           "fechaOrden": "2025-02"
         },
         {
@@ -333,8 +363,8 @@
           "persecucion": 186,
           "codigo107": 26,
           "whatsapp": 576,
-          "radio": 450,
-          "videovigilancia": 306,
+          "radio": 0,
+          "videovigilancia": 450,
           "fechaOrden": "2025-03"
         },
         {
@@ -345,8 +375,8 @@
           "persecucion": 206,
           "codigo107": 25,
           "whatsapp": 788,
-          "radio": 125,
-          "videovigilancia": 33,
+          "radio": 0,
+          "videovigilancia": 125,
           "fechaOrden": "2025-04"
         },
         {
@@ -357,8 +387,8 @@
           "persecucion": 231,
           "codigo107": 23,
           "whatsapp": 1189,
-          "radio": 139,
-          "videovigilancia": 27,
+          "radio": 0,
+          "videovigilancia": 139,
           "fechaOrden": "2025-05"
         },
         {
@@ -369,8 +399,8 @@
           "persecucion": 335,
           "codigo107": 57,
           "whatsapp": 1504,
-          "radio": 236,
-          "videovigilancia": 27,
+          "radio": 0,
+          "videovigilancia": 236,
           "fechaOrden": "2025-06"
         },
         {
@@ -381,8 +411,8 @@
           "persecucion": 513,
           "codigo107": 77,
           "whatsapp": 1872,
-          "radio": 331,
-          "videovigilancia": 16,
+          "radio": 0,
+          "videovigilancia": 331,
           "fechaOrden": "2025-07"
         },
         {
@@ -393,8 +423,8 @@
           "persecucion": 672,
           "codigo107": 110,
           "whatsapp": 2947,
-          "radio": 444,
-          "videovigilancia": 18,
+          "radio": 0,
+          "videovigilancia": 444,
           "fechaOrden": "2025-08"
         },
         {
@@ -405,8 +435,8 @@
           "persecucion": 708,
           "codigo107": 140,
           "whatsapp": 3121,
-          "radio": 556,
-          "videovigilancia": 9,
+          "radio": 0,
+          "videovigilancia": 556,
           "fechaOrden": "2025-09"
         },
         {
@@ -417,8 +447,8 @@
           "persecucion": 716,
           "codigo107": 194,
           "whatsapp": 3805,
-          "radio": 570,
-          "videovigilancia": 7,
+          "radio": 0,
+          "videovigilancia": 570,
           "fechaOrden": "2025-10"
         },
         {
@@ -429,8 +459,8 @@
           "persecucion": 794,
           "codigo107": 172,
           "whatsapp": 4535,
-          "radio": 527,
-          "videovigilancia": 12,
+          "radio": 0,
+          "videovigilancia": 527,
           "fechaOrden": "2025-11"
         },
         {
@@ -441,8 +471,8 @@
           "persecucion": 822,
           "codigo107": 216,
           "whatsapp": 4807,
-          "radio": 575,
-          "videovigilancia": 5,
+          "radio": 0,
+          "videovigilancia": 575,
           "fechaOrden": "2025-12"
         },
         {
@@ -453,8 +483,8 @@
           "persecucion": 854,
           "codigo107": 151,
           "whatsapp": 4632,
-          "radio": 462,
-          "videovigilancia": 11,
+          "radio": 0,
+          "videovigilancia": 462,
           "fechaOrden": "2026-01"
         },
         {
@@ -465,8 +495,8 @@
           "persecucion": 894,
           "codigo107": 176,
           "whatsapp": 4626,
-          "radio": 519,
-          "videovigilancia": 2,
+          "radio": 0,
+          "videovigilancia": 519,
           "fechaOrden": "2026-02"
         },
         {
@@ -477,8 +507,8 @@
           "persecucion": 1027,
           "codigo107": 206,
           "whatsapp": 5317,
-          "radio": 557,
-          "videovigilancia": 12,
+          "radio": 0,
+          "videovigilancia": 557,
           "fechaOrden": "2026-03"
         },
         {
@@ -489,8 +519,8 @@
           "persecucion": 938,
           "codigo107": 221,
           "whatsapp": 5182,
-          "radio": 496,
-          "videovigilancia": 10,
+          "radio": 0,
+          "videovigilancia": 496,
           "fechaOrden": "2026-04"
         },
         {
@@ -501,8 +531,8 @@
           "persecucion": 845,
           "codigo107": 251,
           "whatsapp": 5248,
-          "radio": 555,
-          "videovigilancia": 12,
+          "radio": 0,
+          "videovigilancia": 555,
           "fechaOrden": "2026-05"
         },
         {
@@ -513,8 +543,8 @@
           "persecucion": 839,
           "codigo107": 250,
           "whatsapp": 5074,
-          "radio": 505,
-          "videovigilancia": 14,
+          "radio": 0,
+          "videovigilancia": 505,
           "fechaOrden": "2026-06"
         },
         {
@@ -525,9 +555,45 @@
           "persecucion": 921,
           "codigo107": 267,
           "whatsapp": 5490,
-          "radio": 565,
-          "videovigilancia": 17,
+          "radio": 0,
+          "videovigilancia": 565,
           "fechaOrden": "2026-07"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "totalAlertas": 9074,
+          "prevencion": 7403,
+          "persecucion": 1320,
+          "codigo107": 351,
+          "whatsapp": 8442,
+          "radio": 0,
+          "videovigilancia": 620,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "totalAlertas": 9849,
+          "prevencion": 8045,
+          "persecucion": 1404,
+          "codigo107": 400,
+          "whatsapp": 9231,
+          "radio": 0,
+          "videovigilancia": 604,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "totalAlertas": 11008,
+          "prevencion": 9078,
+          "persecucion": 1467,
+          "codigo107": 463,
+          "whatsapp": 9785,
+          "radio": 591,
+          "videovigilancia": 616,
+          "fechaOrden": "2026-10"
         }
       ],
       "metadata": {
@@ -555,7 +621,7 @@
         {
           "2024": 6,
           "2025": 919,
-          "2026": 984,
+          "2026": 1575,
           "tipo": "ALARMA"
         },
         {
@@ -573,13 +639,13 @@
         {
           "2024": 0,
           "2025": 363,
-          "2026": 530,
+          "2026": 795,
           "tipo": "ASISTENCIA A PERSONA"
         },
         {
           "2024": 0,
           "2025": 1,
-          "2026": 3,
+          "2026": 4,
           "tipo": "BOTON DE PANICO"
         },
         {
@@ -591,43 +657,43 @@
         {
           "2024": 0,
           "2025": 0,
-          "2026": 435,
+          "2026": 1033,
           "tipo": "CONSTATADORES"
         },
         {
           "2024": 0,
           "2025": 85,
-          "2026": 330,
+          "2026": 520,
           "tipo": "CONSUMO"
         },
         {
           "2024": 0,
           "2025": 26,
-          "2026": 2,
+          "2026": 4,
           "tipo": "CONTROL POLICIAL"
         },
         {
           "2024": 2,
           "2025": 303,
-          "2026": 296,
+          "2026": 486,
           "tipo": "DAÑO"
         },
         {
           "2024": 0,
           "2025": 2,
-          "2026": 9,
+          "2026": 17,
           "tipo": "DELITO SEXUAL"
         },
         {
           "2024": 0,
           "2025": 20,
-          "2026": 56,
+          "2026": 88,
           "tipo": "DESAPARICION DE PERSONAS"
         },
         {
           "2024": 0,
           "2025": 5,
-          "2026": 8,
+          "2026": 10,
           "tipo": "DESPERFECTO MECANICO"
         },
         {
@@ -639,67 +705,67 @@
         {
           "2024": 37,
           "2025": 4851,
-          "2026": 9323,
+          "2026": 16409,
           "tipo": "DISTURBIOS"
         },
         {
           "2024": 0,
           "2025": 104,
-          "2026": 54,
+          "2026": 79,
           "tipo": "DROGAS"
         },
         {
           "2024": 2,
           "2025": 405,
-          "2026": 529,
+          "2026": 1179,
           "tipo": "EMERGENCIA CIVIL"
         },
         {
           "2024": 6,
           "2025": 808,
-          "2026": 1564,
+          "2026": 2808,
           "tipo": "EMERGENCIA DE SALUD (107)"
         },
         {
           "2024": 0,
           "2025": 15,
-          "2026": 0,
+          "2026": 1,
           "tipo": "ENGAÑO"
         },
         {
           "2024": 1,
           "2025": 17,
-          "2026": 84,
+          "2026": 129,
           "tipo": "ESTAFA"
         },
         {
           "2024": 1,
           "2025": 161,
-          "2026": 234,
+          "2026": 359,
           "tipo": "HURTO"
         },
         {
           "2024": 0,
           "2025": 362,
-          "2026": 533,
+          "2026": 913,
           "tipo": "INCENDIO"
         },
         {
           "2024": 4,
           "2025": 814,
-          "2026": 1195,
+          "2026": 2001,
           "tipo": "INCIDENTES VIALES"
         },
         {
           "2024": 0,
           "2025": 48,
-          "2026": 0,
+          "2026": 2,
           "tipo": "PEDIDO DE PARADERO"
         },
         {
           "2024": 15,
           "2025": 1494,
-          "2026": 2183,
+          "2026": 3783,
           "tipo": "ROBO"
         },
         {
@@ -711,7 +777,7 @@
         {
           "2024": 0,
           "2025": 78,
-          "2026": 14,
+          "2026": 15,
           "tipo": "SECUESTRO DE ELEMENTOS"
         },
         {
@@ -723,61 +789,61 @@
         {
           "2024": 29,
           "2025": 4809,
-          "2026": 6823,
+          "2026": 12813,
           "tipo": "SOLICITUD DE PRESENCIA POLICIAL"
         },
         {
           "2024": 104,
           "2025": 9411,
-          "2026": 11371,
+          "2026": 19637,
           "tipo": "SOSPECHOSO"
         },
         {
           "2024": 1,
           "2025": 7,
-          "2026": 6,
+          "2026": 17,
           "tipo": "SUJETO ARMADO"
         },
         {
           "2024": 0,
           "2025": 226,
-          "2026": 599,
+          "2026": 996,
           "tipo": "SUJETO EN EL PATIO - SUJETO EN LOS TECHOS"
         },
         {
           "2024": 4,
           "2025": 764,
-          "2026": 1077,
+          "2026": 1861,
           "tipo": "TENTATIVA DE ROBO"
         },
         {
           "2024": 0,
           "2025": 23,
-          "2026": 37,
+          "2026": 64,
           "tipo": "TENTATIVA DE SUICIDIO"
         },
         {
           "2024": 0,
           "2025": 0,
-          "2026": 29,
+          "2026": 48,
           "tipo": "TENTATIVA DE USURPACION"
         },
         {
           "2024": 0,
           "2025": 5,
-          "2026": 7,
+          "2026": 18,
           "tipo": "TIROTEO"
         },
         {
           "2024": 0,
           "2025": 21,
-          "2026": 22,
+          "2026": 40,
           "tipo": "USURPACION"
         },
         {
           "2024": 2,
           "2025": 602,
-          "2026": 968,
+          "2026": 1532,
           "tipo": "VIOLENCIA"
         }
       ],
@@ -4138,6 +4204,13 @@
         {
           "anio": 2026,
           "mes": "Enero",
+          "tipo": "ENGAÑO",
+          "cantidad": 0,
+          "fechaOrden": "2026-01"
+        },
+        {
+          "anio": 2026,
+          "mes": "Enero",
           "tipo": "ESTAFA",
           "cantidad": 10,
           "fechaOrden": "2026-01"
@@ -4161,6 +4234,13 @@
           "mes": "Enero",
           "tipo": "INCIDENTES VIALES",
           "cantidad": 105,
+          "fechaOrden": "2026-01"
+        },
+        {
+          "anio": 2026,
+          "mes": "Enero",
+          "tipo": "PEDIDO DE PARADERO",
+          "cantidad": 0,
           "fechaOrden": "2026-01"
         },
         {
@@ -4355,6 +4435,13 @@
         {
           "anio": 2026,
           "mes": "Febrero",
+          "tipo": "ENGAÑO",
+          "cantidad": 0,
+          "fechaOrden": "2026-02"
+        },
+        {
+          "anio": 2026,
+          "mes": "Febrero",
           "tipo": "ESTAFA",
           "cantidad": 11,
           "fechaOrden": "2026-02"
@@ -4378,6 +4465,13 @@
           "mes": "Febrero",
           "tipo": "INCIDENTES VIALES",
           "cantidad": 155,
+          "fechaOrden": "2026-02"
+        },
+        {
+          "anio": 2026,
+          "mes": "Febrero",
+          "tipo": "PEDIDO DE PARADERO",
+          "cantidad": 0,
           "fechaOrden": "2026-02"
         },
         {
@@ -4572,6 +4666,13 @@
         {
           "anio": 2026,
           "mes": "Marzo",
+          "tipo": "ENGAÑO",
+          "cantidad": 0,
+          "fechaOrden": "2026-03"
+        },
+        {
+          "anio": 2026,
+          "mes": "Marzo",
           "tipo": "ESTAFA",
           "cantidad": 18,
           "fechaOrden": "2026-03"
@@ -4595,6 +4696,13 @@
           "mes": "Marzo",
           "tipo": "INCIDENTES VIALES",
           "cantidad": 202,
+          "fechaOrden": "2026-03"
+        },
+        {
+          "anio": 2026,
+          "mes": "Marzo",
+          "tipo": "PEDIDO DE PARADERO",
+          "cantidad": 0,
           "fechaOrden": "2026-03"
         },
         {
@@ -4789,6 +4897,13 @@
         {
           "anio": 2026,
           "mes": "Abril",
+          "tipo": "ENGAÑO",
+          "cantidad": 0,
+          "fechaOrden": "2026-04"
+        },
+        {
+          "anio": 2026,
+          "mes": "Abril",
           "tipo": "ESTAFA",
           "cantidad": 13,
           "fechaOrden": "2026-04"
@@ -4812,6 +4927,13 @@
           "mes": "Abril",
           "tipo": "INCIDENTES VIALES",
           "cantidad": 177,
+          "fechaOrden": "2026-04"
+        },
+        {
+          "anio": 2026,
+          "mes": "Abril",
+          "tipo": "PEDIDO DE PARADERO",
+          "cantidad": 0,
           "fechaOrden": "2026-04"
         },
         {
@@ -5006,6 +5128,13 @@
         {
           "anio": 2026,
           "mes": "Mayo",
+          "tipo": "ENGAÑO",
+          "cantidad": 0,
+          "fechaOrden": "2026-05"
+        },
+        {
+          "anio": 2026,
+          "mes": "Mayo",
           "tipo": "ESTAFA",
           "cantidad": 10,
           "fechaOrden": "2026-05"
@@ -5029,6 +5158,13 @@
           "mes": "Mayo",
           "tipo": "INCIDENTES VIALES",
           "cantidad": 211,
+          "fechaOrden": "2026-05"
+        },
+        {
+          "anio": 2026,
+          "mes": "Mayo",
+          "tipo": "PEDIDO DE PARADERO",
+          "cantidad": 0,
           "fechaOrden": "2026-05"
         },
         {
@@ -5223,6 +5359,13 @@
         {
           "anio": 2026,
           "mes": "Junio",
+          "tipo": "ENGAÑO",
+          "cantidad": 0,
+          "fechaOrden": "2026-06"
+        },
+        {
+          "anio": 2026,
+          "mes": "Junio",
           "tipo": "ESTAFA",
           "cantidad": 11,
           "fechaOrden": "2026-06"
@@ -5246,6 +5389,13 @@
           "mes": "Junio",
           "tipo": "INCIDENTES VIALES",
           "cantidad": 191,
+          "fechaOrden": "2026-06"
+        },
+        {
+          "anio": 2026,
+          "mes": "Junio",
+          "tipo": "PEDIDO DE PARADERO",
+          "cantidad": 0,
           "fechaOrden": "2026-06"
         },
         {
@@ -5440,6 +5590,13 @@
         {
           "anio": 2026,
           "mes": "Julio",
+          "tipo": "ENGAÑO",
+          "cantidad": 0,
+          "fechaOrden": "2026-07"
+        },
+        {
+          "anio": 2026,
+          "mes": "Julio",
           "tipo": "ESTAFA",
           "cantidad": 11,
           "fechaOrden": "2026-07"
@@ -5463,6 +5620,13 @@
           "mes": "Julio",
           "tipo": "INCIDENTES VIALES",
           "cantidad": 154,
+          "fechaOrden": "2026-07"
+        },
+        {
+          "anio": 2026,
+          "mes": "Julio",
+          "tipo": "PEDIDO DE PARADERO",
+          "cantidad": 0,
           "fechaOrden": "2026-07"
         },
         {
@@ -5548,6 +5712,699 @@
           "tipo": "VIOLENCIA",
           "cantidad": 113,
           "fechaOrden": "2026-07"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "ALARMA",
+          "cantidad": 187,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "AMENAZA DE BOMBA",
+          "cantidad": 0,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "ASISTENCIA A PERSONA",
+          "cantidad": 76,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "BOTON DE PANICO",
+          "cantidad": 0,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "CONSTATADORES",
+          "cantidad": 194,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "CONSUMO",
+          "cantidad": 52,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "CONTROL POLICIAL",
+          "cantidad": 0,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "DAÑO",
+          "cantidad": 51,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "DELITO SEXUAL",
+          "cantidad": 1,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "DESAPARICION DE PERSONAS",
+          "cantidad": 11,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "DESPERFECTO MECANICO",
+          "cantidad": 0,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "DISTURBIOS",
+          "cantidad": 1933,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "DROGAS",
+          "cantidad": 7,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "EMERGENCIA CIVIL",
+          "cantidad": 158,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "EMERGENCIA DE SALUD (107)",
+          "cantidad": 366,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "ENGAÑO",
+          "cantidad": 0,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "ESTAFA",
+          "cantidad": 15,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "HURTO",
+          "cantidad": 40,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "INCENDIO",
+          "cantidad": 135,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "INCIDENTES VIALES",
+          "cantidad": 228,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "PEDIDO DE PARADERO",
+          "cantidad": 1,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "ROBO",
+          "cantidad": 508,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "SECUESTRO DE ELEMENTOS",
+          "cantidad": 0,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "SOLICITUD DE PRESENCIA POLICIAL",
+          "cantidad": 1891,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "SOSPECHOSO",
+          "cantidad": 2598,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "SUJETO ARMADO",
+          "cantidad": 5,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "SUJETO EN EL PATIO - SUJETO EN LOS TECHOS",
+          "cantidad": 155,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "TENTATIVA DE ROBO",
+          "cantidad": 262,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "TENTATIVA DE SUICIDIO",
+          "cantidad": 7,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "TENTATIVA DE USURPACION",
+          "cantidad": 7,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "TIROTEO",
+          "cantidad": 2,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "USURPACION",
+          "cantidad": 5,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "VIOLENCIA",
+          "cantidad": 179,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "ALARMA",
+          "cantidad": 208,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "AMENAZA DE BOMBA",
+          "cantidad": 0,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "ASISTENCIA A PERSONA",
+          "cantidad": 78,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "BOTON DE PANICO",
+          "cantidad": 0,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "CONSTATADORES",
+          "cantidad": 195,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "CONSUMO",
+          "cantidad": 55,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "CONTROL POLICIAL",
+          "cantidad": 1,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "DAÑO",
+          "cantidad": 69,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "DELITO SEXUAL",
+          "cantidad": 4,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "DESAPARICION DE PERSONAS",
+          "cantidad": 9,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "DESPERFECTO MECANICO",
+          "cantidad": 1,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "DISTURBIOS",
+          "cantidad": 2388,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "DROGAS",
+          "cantidad": 11,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "EMERGENCIA CIVIL",
+          "cantidad": 229,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "EMERGENCIA DE SALUD (107)",
+          "cantidad": 404,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "ENGAÑO",
+          "cantidad": 1,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "ESTAFA",
+          "cantidad": 10,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "HURTO",
+          "cantidad": 41,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "INCENDIO",
+          "cantidad": 135,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "INCIDENTES VIALES",
+          "cantidad": 261,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "PEDIDO DE PARADERO",
+          "cantidad": 0,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "ROBO",
+          "cantidad": 546,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "SECUESTRO DE ELEMENTOS",
+          "cantidad": 1,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "SOLICITUD DE PRESENCIA POLICIAL",
+          "cantidad": 2032,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "SOSPECHOSO",
+          "cantidad": 2584,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "SUJETO ARMADO",
+          "cantidad": 3,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "SUJETO EN EL PATIO - SUJETO EN LOS TECHOS",
+          "cantidad": 119,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "TENTATIVA DE ROBO",
+          "cantidad": 240,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "TENTATIVA DE SUICIDIO",
+          "cantidad": 13,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "TENTATIVA DE USURPACION",
+          "cantidad": 5,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "TIROTEO",
+          "cantidad": 5,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "USURPACION",
+          "cantidad": 7,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "tipo": "VIOLENCIA",
+          "cantidad": 194,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "ALARMA",
+          "cantidad": 196,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "AMENAZA DE BOMBA",
+          "cantidad": 0,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "ASISTENCIA A PERSONA",
+          "cantidad": 111,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "BOTON DE PANICO",
+          "cantidad": 1,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "CONSTATADORES",
+          "cantidad": 209,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "CONSUMO",
+          "cantidad": 83,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "CONTROL POLICIAL",
+          "cantidad": 1,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "DAÑO",
+          "cantidad": 70,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "DELITO SEXUAL",
+          "cantidad": 3,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "DESAPARICION DE PERSONAS",
+          "cantidad": 12,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "DESPERFECTO MECANICO",
+          "cantidad": 1,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "DISTURBIOS",
+          "cantidad": 2765,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "DROGAS",
+          "cantidad": 7,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "EMERGENCIA CIVIL",
+          "cantidad": 263,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "EMERGENCIA DE SALUD (107)",
+          "cantidad": 474,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "ENGAÑO",
+          "cantidad": 0,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "ESTAFA",
+          "cantidad": 20,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "HURTO",
+          "cantidad": 44,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "INCENDIO",
+          "cantidad": 110,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "INCIDENTES VIALES",
+          "cantidad": 317,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "PEDIDO DE PARADERO",
+          "cantidad": 1,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "ROBO",
+          "cantidad": 546,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "SECUESTRO DE ELEMENTOS",
+          "cantidad": 0,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "SOLICITUD DE PRESENCIA POLICIAL",
+          "cantidad": 2067,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "SOSPECHOSO",
+          "cantidad": 3084,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "SUJETO ARMADO",
+          "cantidad": 3,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "SUJETO EN EL PATIO - SUJETO EN LOS TECHOS",
+          "cantidad": 123,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "TENTATIVA DE ROBO",
+          "cantidad": 282,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "TENTATIVA DE SUICIDIO",
+          "cantidad": 7,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "TENTATIVA DE USURPACION",
+          "cantidad": 7,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "TIROTEO",
+          "cantidad": 4,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "USURPACION",
+          "cantidad": 6,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "tipo": "VIOLENCIA",
+          "cantidad": 191,
+          "fechaOrden": "2026-10"
         }
       ],
       "metadata": {
@@ -5786,6 +6643,36 @@
           "adheridos": 152480,
           "porcentajePoblacionObjetivoAdherida": 25.56,
           "fechaOrden": "2026-07"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "cantidadBarrios": 234,
+          "poblacion": 795421,
+          "poblacionObjetivo": 596566,
+          "adheridos": 169147,
+          "porcentajePoblacionObjetivoAdherida": 28.35,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
+          "cantidadBarrios": 234,
+          "poblacion": 795421,
+          "poblacionObjetivo": 596566,
+          "adheridos": 182951,
+          "porcentajePoblacionObjetivoAdherida": 30.67,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
+          "cantidadBarrios": 234,
+          "poblacion": 795421,
+          "poblacionObjetivo": 596566,
+          "adheridos": 194303,
+          "porcentajePoblacionObjetivoAdherida": 32.57,
+          "fechaOrden": "2026-10"
         }
       ],
       "metadata": {
