@@ -1,37 +1,37 @@
 {
   "id": "visualizacion-tableros-recursos",
-  "fileName": "VISUALIZACIÓN tableros recursos (15).xlsx",
+  "fileName": "VISUALIZACIÓN tableros recursos (16).xlsx",
   "sheets": {
     "Móviles": {
       "type": "movilesEquipamiento",
-      "fileName": "VISUALIZACIÓN tableros recursos (15).xlsx",
+      "fileName": "VISUALIZACIÓN tableros recursos (16).xlsx",
       "sourceSheetName": "Moviles",
-      "fechaCarga": "2026-11-30",
-      "fechaCargaLabel": "30 de noviembre de 2026",
+      "fechaCarga": "2026-12-09",
+      "fechaCargaLabel": "09 de diciembre de 2026",
       "resumen": {
-        "activos": 263,
+        "activos": 258,
         "enReparacion": 0,
-        "fueraDeServicio": 75,
+        "fueraDeServicio": 80,
         "totalMoviles": 338,
-        "chalecos": 556,
-        "porcentajeOperatividad": 77.81065088757396
+        "chalecos": 557,
+        "porcentajeOperatividad": 76.33136094674556
       },
       "movilesPorZona": [
         {
           "zona": "Norte",
           "name": "Norte",
-          "activos": 101,
+          "activos": 102,
           "enReparacion": 0,
-          "fueraDeServicio": 21,
+          "fueraDeServicio": 20,
           "total": 122
         },
         {
           "zona": "Sur",
           "name": "Sur",
-          "activos": 126,
+          "activos": 121,
           "enReparacion": 0,
-          "fueraDeServicio": 16,
-          "total": 142
+          "fueraDeServicio": 22,
+          "total": 143
         }
       ],
       "chalecosPorZona": [
@@ -43,7 +43,7 @@
         {
           "zona": "Sur",
           "name": "Sur",
-          "cantidad": 250
+          "cantidad": 251
         }
       ],
       "movilesPorCuadrante": [
@@ -58,17 +58,17 @@
         {
           "cuadrante": "2",
           "name": "2",
-          "activos": 57,
+          "activos": 56,
           "enReparacion": 0,
-          "fueraDeServicio": 11,
+          "fueraDeServicio": 12,
           "total": 68
         },
         {
           "cuadrante": "3",
           "name": "3",
-          "activos": 21,
+          "activos": 22,
           "enReparacion": 0,
-          "fueraDeServicio": 6,
+          "fueraDeServicio": 5,
           "total": 27
         },
         {
@@ -82,33 +82,33 @@
         {
           "cuadrante": "5",
           "name": "5",
-          "activos": 25,
+          "activos": 24,
           "enReparacion": 0,
-          "fueraDeServicio": 4,
+          "fueraDeServicio": 5,
           "total": 29
         },
         {
           "cuadrante": "6",
           "name": "6",
-          "activos": 34,
+          "activos": 33,
           "enReparacion": 0,
-          "fueraDeServicio": 2,
+          "fueraDeServicio": 3,
           "total": 36
         },
         {
           "cuadrante": "7",
           "name": "7",
-          "activos": 49,
+          "activos": 46,
           "enReparacion": 0,
-          "fueraDeServicio": 4,
-          "total": 53
+          "fueraDeServicio": 8,
+          "total": 54
         },
         {
           "cuadrante": "8",
           "name": "8",
-          "activos": 9,
+          "activos": 10,
           "enReparacion": 0,
-          "fueraDeServicio": 3,
+          "fueraDeServicio": 2,
           "total": 12
         }
       ],
@@ -116,7 +116,7 @@
         {
           "cuadrante": "1",
           "name": "1",
-          "cantidad": 43
+          "cantidad": 44
         },
         {
           "cuadrante": "2",
@@ -176,15 +176,15 @@
           "name": "3",
           "activos": 11,
           "enReparacion": 0,
-          "fueraDeServicio": 1,
-          "total": 12
+          "fueraDeServicio": 2,
+          "total": 13
         },
         {
           "distrito": "4",
           "name": "4",
-          "activos": 19,
+          "activos": 18,
           "enReparacion": 0,
-          "fueraDeServicio": 0,
+          "fueraDeServicio": 1,
           "total": 19
         },
         {
@@ -198,9 +198,9 @@
         {
           "distrito": "6",
           "name": "6",
-          "activos": 9,
+          "activos": 10,
           "enReparacion": 0,
-          "fueraDeServicio": 3,
+          "fueraDeServicio": 2,
           "total": 12
         },
         {
@@ -222,9 +222,9 @@
         {
           "distrito": "9",
           "name": "9",
-          "activos": 2,
+          "activos": 3,
           "enReparacion": 0,
-          "fueraDeServicio": 1,
+          "fueraDeServicio": 0,
           "total": 3
         },
         {
@@ -246,9 +246,9 @@
         {
           "distrito": "12",
           "name": "12",
-          "activos": 14,
+          "activos": 13,
           "enReparacion": 0,
-          "fueraDeServicio": 0,
+          "fueraDeServicio": 1,
           "total": 14
         },
         {
@@ -270,9 +270,9 @@
         {
           "distrito": "15",
           "name": "15",
-          "activos": 29,
+          "activos": 28,
           "enReparacion": 0,
-          "fueraDeServicio": 8,
+          "fueraDeServicio": 9,
           "total": 37
         },
         {
@@ -310,9 +310,9 @@
         {
           "distrito": "20",
           "name": "20",
-          "activos": 17,
+          "activos": 15,
           "enReparacion": 0,
-          "fueraDeServicio": 0,
+          "fueraDeServicio": 2,
           "total": 17
         },
         {
@@ -326,9 +326,9 @@
         {
           "distrito": "22",
           "name": "22",
-          "activos": 7,
+          "activos": 6,
           "enReparacion": 0,
-          "fueraDeServicio": 2,
+          "fueraDeServicio": 3,
           "total": 9
         },
         {
@@ -365,7 +365,7 @@
         {
           "distrito": "2",
           "name": "2",
-          "cantidad": 43
+          "cantidad": 44
         },
         {
           "distrito": "3",
@@ -503,10 +503,10 @@
         {
           "dependencia": "Departamento Territorial CENTRO",
           "name": "Departamento Territorial CENTRO",
-          "activos": 2,
+          "activos": 1,
           "enReparacion": 0,
           "fueraDeServicio": 0,
-          "total": 2
+          "total": 1
         },
         {
           "dependencia": "Departamento Territorial NORTE",
@@ -588,22 +588,22 @@
     },
     "Personal": {
       "type": "personalOperativo",
-      "fileName": "VISUALIZACIÓN tableros recursos (15).xlsx",
+      "fileName": "VISUALIZACIÓN tableros recursos (16).xlsx",
       "sourceSheetName": "Personal",
-      "fechaCarga": "2026-11-05",
-      "fechaCargaLabel": "05 de noviembre de 2026",
+      "fechaCarga": "2026-12-09",
+      "fechaCargaLabel": "09 de diciembre de 2026",
       "resumenGeneral": {
         "administrativo": {
-          "jefes": 22,
-          "subalternos": 290,
-          "etac": 51,
+          "jefes": 21,
+          "subalternos": 301,
+          "etac": 54,
           "civil": 140
         },
         "calle": {
-          "jefes": 44,
-          "subalternos": 1098,
-          "etac": 241,
-          "civil": 293
+          "jefes": 43,
+          "subalternos": 1084,
+          "etac": 240,
+          "civil": 298
         },
         "administracion": null,
         "puertaAPuerta": null,
@@ -630,33 +630,33 @@
           "zona": "Dir Sur",
           "name": "Dir Sur",
           "isTotal": false,
-          "jefesAusentes": 0,
-          "jefesPresentes": 1,
-          "subalternosAusentes": 15,
-          "subalternosPresentes": 90,
-          "etacAusentes": 5,
-          "etacPresentes": 11,
+          "jefesAusentes": 1,
+          "jefesPresentes": 0,
+          "subalternosAusentes": 28,
+          "subalternosPresentes": 81,
+          "etacAusentes": 4,
+          "etacPresentes": 13,
           "civilAusentes": 0,
           "civilPresentes": 0,
-          "presentes": 102,
-          "ausentes": 20,
-          "total": 122
+          "presentes": 94,
+          "ausentes": 33,
+          "total": 127
         },
         {
           "zona": "Dir de Monitoreo",
           "name": "Dir de Monitoreo",
           "isTotal": false,
-          "jefesAusentes": 2,
+          "jefesAusentes": 1,
           "jefesPresentes": 9,
           "subalternosAusentes": 3,
-          "subalternosPresentes": 23,
+          "subalternosPresentes": 30,
           "etacAusentes": 1,
-          "etacPresentes": 23,
+          "etacPresentes": 25,
           "civilAusentes": 3,
           "civilPresentes": 133,
-          "presentes": 188,
-          "ausentes": 9,
-          "total": 197
+          "presentes": 197,
+          "ausentes": 8,
+          "total": 205
         },
         {
           "zona": "Logistica",
@@ -695,16 +695,16 @@
           "name": "TOTAL",
           "isTotal": true,
           "jefesAusentes": 5,
-          "jefesPresentes": 17,
-          "subalternosAusentes": 67,
-          "subalternosPresentes": 223,
-          "etacAusentes": 6,
-          "etacPresentes": 45,
+          "jefesPresentes": 16,
+          "subalternosAusentes": 80,
+          "subalternosPresentes": 221,
+          "etacAusentes": 5,
+          "etacPresentes": 49,
           "civilAusentes": 3,
           "civilPresentes": 137,
-          "presentes": 422,
-          "ausentes": 81,
-          "total": 503
+          "presentes": 423,
+          "ausentes": 93,
+          "total": 516
         }
       ],
       "callePorZona": [
@@ -729,16 +729,16 @@
           "name": "DIRECCIÓN PREVENCIÓN CIUDADANA SUR",
           "isTotal": false,
           "jefesAusentes": 2,
-          "jefesPresentes": 19,
-          "subalternosAusentes": 57,
-          "subalternosPresentes": 560,
+          "jefesPresentes": 18,
+          "subalternosAusentes": 88,
+          "subalternosPresentes": 515,
           "etacAusentes": 20,
-          "etacPresentes": 74,
-          "civilAusentes": 11,
+          "etacPresentes": 73,
+          "civilAusentes": 16,
           "civilPresentes": 150,
-          "presentes": 803,
-          "ausentes": 90,
-          "total": 893
+          "presentes": 756,
+          "ausentes": 126,
+          "total": 882
         },
         {
           "zona": "DIRECCIÓN MONITOREO CORDOBESES EN ALERTA",
@@ -761,16 +761,16 @@
           "name": "TOTAL",
           "isTotal": true,
           "jefesAusentes": 2,
-          "jefesPresentes": 42,
-          "subalternosAusentes": 86,
-          "subalternosPresentes": 1012,
+          "jefesPresentes": 41,
+          "subalternosAusentes": 117,
+          "subalternosPresentes": 967,
           "etacAusentes": 41,
-          "etacPresentes": 200,
-          "civilAusentes": 23,
+          "etacPresentes": 199,
+          "civilAusentes": 28,
           "civilPresentes": 270,
-          "presentes": 1524,
-          "ausentes": 152,
-          "total": 1676
+          "presentes": 1477,
+          "ausentes": 188,
+          "total": 1665
         }
       ],
       "callePorCuadrante": [
@@ -778,17 +778,17 @@
           "cuadrante": "1 - Quebrada",
           "name": "1 - Quebrada",
           "isTotal": false,
-          "jefesAusentes": 0,
-          "jefesPresentes": 2,
-          "subalternosAusentes": 8,
-          "subalternosPresentes": 87,
-          "etacAusentes": 3,
-          "etacPresentes": 6,
-          "civilAusentes": 3,
-          "civilPresentes": 27,
-          "presentes": 122,
-          "ausentes": 14,
-          "total": 136
+          "jefesAusentes": 1,
+          "jefesPresentes": 1,
+          "subalternosAusentes": 11,
+          "subalternosPresentes": 85,
+          "etacAusentes": 1,
+          "etacPresentes": 7,
+          "civilAusentes": 8,
+          "civilPresentes": 28,
+          "presentes": 121,
+          "ausentes": 21,
+          "total": 142
         },
         {
           "cuadrante": "2 - Urca",
@@ -844,15 +844,15 @@
           "isTotal": false,
           "jefesAusentes": 0,
           "jefesPresentes": 4,
-          "subalternosAusentes": 14,
-          "subalternosPresentes": 127,
+          "subalternosAusentes": 25,
+          "subalternosPresentes": 112,
           "etacAusentes": 2,
-          "etacPresentes": 9,
+          "etacPresentes": 10,
           "civilAusentes": 1,
-          "civilPresentes": 39,
-          "presentes": 179,
-          "ausentes": 17,
-          "total": 196
+          "civilPresentes": 38,
+          "presentes": 164,
+          "ausentes": 28,
+          "total": 192
         },
         {
           "cuadrante": "6 - Inaudi",
@@ -860,31 +860,31 @@
           "isTotal": false,
           "jefesAusentes": 0,
           "jefesPresentes": 4,
-          "subalternosAusentes": 14,
-          "subalternosPresentes": 131,
-          "etacAusentes": 5,
+          "subalternosAusentes": 17,
+          "subalternosPresentes": 121,
+          "etacAusentes": 4,
           "etacPresentes": 29,
           "civilAusentes": 1,
           "civilPresentes": 23,
-          "presentes": 187,
-          "ausentes": 20,
-          "total": 207
+          "presentes": 177,
+          "ausentes": 22,
+          "total": 199
         },
         {
           "cuadrante": "7 - Caseros",
           "name": "7 - Caseros",
           "isTotal": false,
-          "jefesAusentes": 2,
+          "jefesAusentes": 1,
           "jefesPresentes": 9,
-          "subalternosAusentes": 21,
-          "subalternosPresentes": 215,
-          "etacAusentes": 10,
-          "etacPresentes": 30,
+          "subalternosAusentes": 35,
+          "subalternosPresentes": 197,
+          "etacAusentes": 13,
+          "etacPresentes": 27,
           "civilAusentes": 6,
           "civilPresentes": 61,
-          "presentes": 315,
-          "ausentes": 39,
-          "total": 354
+          "presentes": 294,
+          "ausentes": 55,
+          "total": 349
         },
         {
           "cuadrante": "8 - Pueyrredon",
@@ -907,16 +907,16 @@
           "name": "TOTAL",
           "isTotal": true,
           "jefesAusentes": 2,
-          "jefesPresentes": 22,
-          "subalternosAusentes": 62,
-          "subalternosPresentes": 637,
+          "jefesPresentes": 21,
+          "subalternosAusentes": 93,
+          "subalternosPresentes": 592,
           "etacAusentes": 34,
-          "etacPresentes": 129,
-          "civilAusentes": 13,
+          "etacPresentes": 128,
+          "civilAusentes": 18,
           "civilPresentes": 164,
-          "presentes": 952,
-          "ausentes": 111,
-          "total": 1063
+          "presentes": 905,
+          "ausentes": 147,
+          "total": 1052
         }
       ],
       "callePorDistrito": [
@@ -940,17 +940,17 @@
           "distrito": "2",
           "name": "2",
           "isTotal": false,
-          "jefesAusentes": 0,
-          "jefesPresentes": 2,
-          "subalternosAusentes": 8,
-          "subalternosPresentes": 87,
-          "etacAusentes": 3,
-          "etacPresentes": 6,
-          "civilAusentes": 3,
-          "civilPresentes": 27,
-          "presentes": 122,
-          "ausentes": 14,
-          "total": 136
+          "jefesAusentes": 1,
+          "jefesPresentes": 1,
+          "subalternosAusentes": 11,
+          "subalternosPresentes": 85,
+          "etacAusentes": 1,
+          "etacPresentes": 7,
+          "civilAusentes": 8,
+          "civilPresentes": 28,
+          "presentes": 121,
+          "ausentes": 21,
+          "total": 142
         },
         {
           "distrito": "3",
@@ -958,15 +958,15 @@
           "isTotal": false,
           "jefesAusentes": 0,
           "jefesPresentes": 2,
-          "subalternosAusentes": 7,
-          "subalternosPresentes": 53,
-          "etacAusentes": 4,
-          "etacPresentes": 12,
-          "civilAusentes": 2,
-          "civilPresentes": 13,
-          "presentes": 80,
-          "ausentes": 13,
-          "total": 93
+          "subalternosAusentes": 12,
+          "subalternosPresentes": 50,
+          "etacAusentes": 7,
+          "etacPresentes": 9,
+          "civilAusentes": 3,
+          "civilPresentes": 12,
+          "presentes": 73,
+          "ausentes": 22,
+          "total": 95
         },
         {
           "distrito": "4",
@@ -974,15 +974,15 @@
           "isTotal": false,
           "jefesAusentes": 0,
           "jefesPresentes": 2,
-          "subalternosAusentes": 7,
-          "subalternosPresentes": 72,
-          "etacAusentes": 4,
-          "etacPresentes": 27,
+          "subalternosAusentes": 9,
+          "subalternosPresentes": 65,
+          "etacAusentes": 3,
+          "etacPresentes": 28,
           "civilAusentes": 0,
           "civilPresentes": 5,
-          "presentes": 106,
-          "ausentes": 11,
-          "total": 117
+          "presentes": 100,
+          "ausentes": 12,
+          "total": 112
         },
         {
           "distrito": "5",
@@ -990,15 +990,15 @@
           "isTotal": false,
           "jefesAusentes": 0,
           "jefesPresentes": 2,
-          "subalternosAusentes": 10,
-          "subalternosPresentes": 70,
-          "etacAusentes": 0,
+          "subalternosAusentes": 13,
+          "subalternosPresentes": 64,
+          "etacAusentes": 1,
           "etacPresentes": 2,
           "civilAusentes": 0,
           "civilPresentes": 25,
-          "presentes": 99,
-          "ausentes": 10,
-          "total": 109
+          "presentes": 93,
+          "ausentes": 14,
+          "total": 107
         },
         {
           "distrito": "6",
@@ -1069,16 +1069,16 @@
           "name": "10",
           "isTotal": false,
           "jefesAusentes": 0,
-          "jefesPresentes": 2,
-          "subalternosAusentes": 1,
-          "subalternosPresentes": 37,
+          "jefesPresentes": 1,
+          "subalternosAusentes": 6,
+          "subalternosPresentes": 29,
           "etacAusentes": 1,
-          "etacPresentes": 6,
+          "etacPresentes": 5,
           "civilAusentes": 0,
           "civilPresentes": 6,
-          "presentes": 51,
-          "ausentes": 2,
-          "total": 53
+          "presentes": 41,
+          "ausentes": 7,
+          "total": 48
         },
         {
           "distrito": "11",
@@ -1086,15 +1086,15 @@
           "isTotal": false,
           "jefesAusentes": 0,
           "jefesPresentes": 2,
-          "subalternosAusentes": 7,
-          "subalternosPresentes": 59,
+          "subalternosAusentes": 8,
+          "subalternosPresentes": 56,
           "etacAusentes": 1,
-          "etacPresentes": 2,
+          "etacPresentes": 1,
           "civilAusentes": 1,
           "civilPresentes": 18,
-          "presentes": 81,
-          "ausentes": 9,
-          "total": 90
+          "presentes": 77,
+          "ausentes": 10,
+          "total": 87
         },
         {
           "distrito": "12",
@@ -1102,15 +1102,15 @@
           "isTotal": false,
           "jefesAusentes": 0,
           "jefesPresentes": 2,
-          "subalternosAusentes": 4,
-          "subalternosPresentes": 57,
-          "etacAusentes": 2,
-          "etacPresentes": 7,
+          "subalternosAusentes": 12,
+          "subalternosPresentes": 48,
+          "etacAusentes": 1,
+          "etacPresentes": 8,
           "civilAusentes": 1,
-          "civilPresentes": 14,
-          "presentes": 80,
-          "ausentes": 7,
-          "total": 87
+          "civilPresentes": 13,
+          "presentes": 71,
+          "ausentes": 14,
+          "total": 85
         },
         {
           "distrito": "13",
@@ -1214,15 +1214,15 @@
           "isTotal": false,
           "jefesAusentes": 1,
           "jefesPresentes": 2,
-          "subalternosAusentes": 2,
-          "subalternosPresentes": 31,
+          "subalternosAusentes": 1,
+          "subalternosPresentes": 33,
           "etacAusentes": 5,
-          "etacPresentes": 8,
-          "civilAusentes": 0,
-          "civilPresentes": 6,
-          "presentes": 47,
+          "etacPresentes": 9,
+          "civilAusentes": 1,
+          "civilPresentes": 5,
+          "presentes": 49,
           "ausentes": 8,
-          "total": 55
+          "total": 57
         },
         {
           "distrito": "20",
@@ -1230,15 +1230,15 @@
           "isTotal": false,
           "jefesAusentes": 0,
           "jefesPresentes": 2,
-          "subalternosAusentes": 6,
-          "subalternosPresentes": 48,
+          "subalternosAusentes": 9,
+          "subalternosPresentes": 43,
           "etacAusentes": 0,
           "etacPresentes": 4,
-          "civilAusentes": 2,
-          "civilPresentes": 29,
-          "presentes": 83,
-          "ausentes": 8,
-          "total": 91
+          "civilAusentes": 1,
+          "civilPresentes": 30,
+          "presentes": 79,
+          "ausentes": 10,
+          "total": 89
         },
         {
           "distrito": "21",
@@ -1260,17 +1260,17 @@
           "distrito": "22",
           "name": "22",
           "isTotal": false,
-          "jefesAusentes": 1,
-          "jefesPresentes": 1,
-          "subalternosAusentes": 5,
-          "subalternosPresentes": 46,
+          "jefesAusentes": 0,
+          "jefesPresentes": 2,
+          "subalternosAusentes": 7,
+          "subalternosPresentes": 42,
           "etacAusentes": 0,
           "etacPresentes": 0,
-          "civilAusentes": 2,
-          "civilPresentes": 7,
-          "presentes": 54,
+          "civilAusentes": 1,
+          "civilPresentes": 8,
+          "presentes": 52,
           "ausentes": 8,
-          "total": 62
+          "total": 60
         },
         {
           "distrito": "23",
@@ -1325,16 +1325,16 @@
           "name": "TOTAL",
           "isTotal": true,
           "jefesAusentes": 5,
-          "jefesPresentes": 37,
-          "subalternosAusentes": 85,
-          "subalternosPresentes": 1012,
+          "jefesPresentes": 36,
+          "subalternosAusentes": 116,
+          "subalternosPresentes": 967,
           "etacAusentes": 41,
-          "etacPresentes": 200,
-          "civilAusentes": 22,
+          "etacPresentes": 199,
+          "civilAusentes": 27,
           "civilPresentes": 271,
-          "presentes": 1520,
-          "ausentes": 153,
-          "total": 1673
+          "presentes": 1473,
+          "ausentes": 189,
+          "total": 1662
         }
       ],
       "metadata": {
