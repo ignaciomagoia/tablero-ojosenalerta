@@ -1,36 +1,36 @@
 {
   "id": "visualizacion-tableros-recursos",
-  "fileName": "VISUALIZACIÓN tableros recursos (16).xlsx",
+  "fileName": "VISUALIZACIÓN tableros recursos (17).xlsx",
   "sheets": {
     "Móviles": {
       "type": "movilesEquipamiento",
-      "fileName": "VISUALIZACIÓN tableros recursos (16).xlsx",
+      "fileName": "VISUALIZACIÓN tableros recursos (17).xlsx",
       "sourceSheetName": "Moviles",
-      "fechaCarga": "2026-12-09",
-      "fechaCargaLabel": "09 de diciembre de 2026",
+      "fechaCarga": "2026-12-14",
+      "fechaCargaLabel": "14 de diciembre de 2026",
       "resumen": {
-        "activos": 258,
+        "activos": 254,
         "enReparacion": 0,
-        "fueraDeServicio": 80,
+        "fueraDeServicio": 84,
         "totalMoviles": 338,
         "chalecos": 557,
-        "porcentajeOperatividad": 76.33136094674556
+        "porcentajeOperatividad": 75.14792899408283
       },
       "movilesPorZona": [
         {
           "zona": "Norte",
           "name": "Norte",
-          "activos": 102,
+          "activos": 99,
           "enReparacion": 0,
-          "fueraDeServicio": 20,
+          "fueraDeServicio": 23,
           "total": 122
         },
         {
           "zona": "Sur",
           "name": "Sur",
-          "activos": 121,
+          "activos": 120,
           "enReparacion": 0,
-          "fueraDeServicio": 22,
+          "fueraDeServicio": 23,
           "total": 143
         }
       ],
@@ -58,17 +58,17 @@
         {
           "cuadrante": "2",
           "name": "2",
-          "activos": 56,
+          "activos": 54,
           "enReparacion": 0,
-          "fueraDeServicio": 12,
+          "fueraDeServicio": 14,
           "total": 68
         },
         {
           "cuadrante": "3",
           "name": "3",
-          "activos": 22,
+          "activos": 21,
           "enReparacion": 0,
-          "fueraDeServicio": 5,
+          "fueraDeServicio": 6,
           "total": 27
         },
         {
@@ -82,25 +82,25 @@
         {
           "cuadrante": "5",
           "name": "5",
-          "activos": 24,
+          "activos": 22,
           "enReparacion": 0,
-          "fueraDeServicio": 5,
+          "fueraDeServicio": 7,
           "total": 29
         },
         {
           "cuadrante": "6",
           "name": "6",
-          "activos": 33,
+          "activos": 32,
           "enReparacion": 0,
-          "fueraDeServicio": 3,
+          "fueraDeServicio": 4,
           "total": 36
         },
         {
           "cuadrante": "7",
           "name": "7",
-          "activos": 46,
+          "activos": 48,
           "enReparacion": 0,
-          "fueraDeServicio": 8,
+          "fueraDeServicio": 6,
           "total": 54
         },
         {
@@ -131,7 +131,7 @@
         {
           "cuadrante": "4",
           "name": "4",
-          "cantidad": 50
+          "cantidad": 51
         },
         {
           "cuadrante": "5",
@@ -151,7 +151,7 @@
         {
           "cuadrante": "8",
           "name": "8",
-          "cantidad": 22
+          "cantidad": 21
         }
       ],
       "movilesPorDistrito": [
@@ -222,9 +222,9 @@
         {
           "distrito": "9",
           "name": "9",
-          "activos": 3,
+          "activos": 2,
           "enReparacion": 0,
-          "fueraDeServicio": 0,
+          "fueraDeServicio": 1,
           "total": 3
         },
         {
@@ -238,17 +238,17 @@
         {
           "distrito": "11",
           "name": "11",
-          "activos": 15,
+          "activos": 14,
           "enReparacion": 0,
-          "fueraDeServicio": 2,
+          "fueraDeServicio": 3,
           "total": 17
         },
         {
           "distrito": "12",
           "name": "12",
-          "activos": 13,
+          "activos": 11,
           "enReparacion": 0,
-          "fueraDeServicio": 1,
+          "fueraDeServicio": 3,
           "total": 14
         },
         {
@@ -310,9 +310,9 @@
         {
           "distrito": "20",
           "name": "20",
-          "activos": 15,
+          "activos": 16,
           "enReparacion": 0,
-          "fueraDeServicio": 2,
+          "fueraDeServicio": 1,
           "total": 17
         },
         {
@@ -326,9 +326,9 @@
         {
           "distrito": "22",
           "name": "22",
-          "activos": 6,
+          "activos": 7,
           "enReparacion": 0,
-          "fueraDeServicio": 3,
+          "fueraDeServicio": 2,
           "total": 9
         },
         {
@@ -350,9 +350,9 @@
         {
           "distrito": "24 bis",
           "name": "24 bis",
-          "activos": 20,
+          "activos": 18,
           "enReparacion": 0,
-          "fueraDeServicio": 2,
+          "fueraDeServicio": 4,
           "total": 22
         }
       ],
@@ -385,7 +385,7 @@
         {
           "distrito": "6",
           "name": "6",
-          "cantidad": 22
+          "cantidad": 21
         },
         {
           "distrito": "7",
@@ -405,7 +405,7 @@
         {
           "distrito": "10",
           "name": "10",
-          "cantidad": 16
+          "cantidad": 15
         },
         {
           "distrito": "11",
@@ -420,7 +420,7 @@
         {
           "distrito": "13",
           "name": "13",
-          "cantidad": 27
+          "cantidad": 28
         },
         {
           "distrito": "14",
@@ -450,7 +450,7 @@
         {
           "distrito": "19",
           "name": "19",
-          "cantidad": 17
+          "cantidad": 18
         },
         {
           "distrito": "20",
@@ -588,7 +588,7 @@
     },
     "Personal": {
       "type": "personalOperativo",
-      "fileName": "VISUALIZACIÓN tableros recursos (16).xlsx",
+      "fileName": "VISUALIZACIÓN tableros recursos (17).xlsx",
       "sourceSheetName": "Personal",
       "fechaCarga": "2026-12-09",
       "fechaCargaLabel": "09 de diciembre de 2026",
