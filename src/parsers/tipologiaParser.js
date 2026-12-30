@@ -22,6 +22,7 @@ export const TIPOLOGIA_SHEET_COLUMNS = [
   'persecucion',
   'codigo107',
   'whatsapp',
+  'linea911',
   'radio',
   'videovigilancia',
   'fechaOrden',
@@ -33,16 +34,18 @@ export const TIPOLOGIA_NUMERIC_COLUMNS = [
   'persecucion',
   'codigo107',
   'whatsapp',
+  'linea911',
   'radio',
   'videovigilancia',
 ];
 
 export function parseTipologiaSheet(matrix) {
+  const media = getMediaColumns(matrix);
   let currentYear = null;
 
   return matrix
     .reduce((rows, row) => {
-      if (!Array.isArray(row) || isEmptyRow(row.slice(0, 9))) {
+      if (!Array.isArray(row) || isEmptyRow(row.slice(0, 3))) {
         return rows;
       }
 
@@ -71,9 +74,10 @@ export function parseTipologiaSheet(matrix) {
         prevencion: parseNumber(row[3]),
         persecucion: parseNumber(row[4]),
         codigo107: parseNumber(row[5]),
-        whatsapp: parseNumber(row[6]),
-        radio: parseNumber(row[7]),
-        videovigilancia: parseNumber(row[8]),
+        whatsapp: parseNumber(row[media.whatsapp]),
+        linea911: parseNumber(row[media.linea911]),
+        radio: parseNumber(row[media.radio]),
+        videovigilancia: parseNumber(row[media.videovigilancia]),
         fechaOrden: `${currentYear}-${getMonthNumber(monthName)}`,
       });
 
@@ -82,6 +86,25 @@ export function parseTipologiaSheet(matrix) {
     .sort((leftRow, rightRow) =>
       leftRow.fechaOrden.localeCompare(rightRow.fechaOrden),
     );
+}
+
+function getMediaColumns(matrix) {
+  const header = matrix.find((row) =>
+    Array.isArray(row) && row.some((cell) => normalizeText(cell) === 'WHATSAPP'),
+  );
+
+  // Las matrices antiguas sin encabezados tienen tres medios de ingreso.
+  if (!header) {
+    return { whatsapp: 6, linea911: -1, radio: 7, videovigilancia: 8 };
+  }
+
+  const labels = header.map(normalizeText);
+  return {
+    whatsapp: labels.indexOf('WHATSAPP'),
+    linea911: labels.indexOf('911'),
+    radio: labels.indexOf('RADIO'),
+    videovigilancia: labels.indexOf('VIDEOVIGILANCIA'),
+  };
 }
 
 export function getMonthNumber(monthName) {

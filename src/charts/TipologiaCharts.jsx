@@ -13,7 +13,7 @@ import {
   YAxis,
 } from 'recharts';
 
-const COLORS = ['#1f4e79', '#4ba3c7', '#2e7d59'];
+const COLORS = ['#1f4e79', '#4ba3c7', '#2e7d59', '#d9822b'];
 
 export function formatPeriodo(row) {
   return `${row.mes} ${row.anio}`;
@@ -58,6 +58,7 @@ function TipologiaCharts({ rows }) {
     { name: 'Whatsapp', value: sumColumn(filteredRows, 'whatsapp') },
     { name: 'Radio', value: sumColumn(filteredRows, 'radio') },
     { name: 'Videovigilancia', value: sumColumn(filteredRows, 'videovigilancia') },
+    { name: '911', value: sumColumn(filteredRows, 'linea911') },
   ]);
 
   return (

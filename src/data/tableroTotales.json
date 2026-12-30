@@ -1,6 +1,6 @@
 {
   "id": "tablero-totales",
-  "fileName": "Tablero totales  (1).xlsx",
+  "fileName": "Tablero totales  (2).xlsx",
   "sheets": {
     "Alertas - Positivos - Aprehendi": {
       "columns": [
@@ -263,6 +263,16 @@
           "aprehendidos": 224,
           "elementosSecuestrados": 711,
           "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "totalAlertas": 13173,
+          "totalPositivos": 401,
+          "porcentajePositivos": 7.44,
+          "aprehendidos": 199,
+          "elementosSecuestrados": 721,
+          "fechaOrden": "2026-11"
         }
       ],
       "metadata": {
@@ -290,6 +300,7 @@
         "persecucion",
         "codigo107",
         "whatsapp",
+        "linea911",
         "radio",
         "videovigilancia",
         "fechaOrden"
@@ -303,6 +314,7 @@
           "persecucion": 0,
           "codigo107": 0,
           "whatsapp": 0,
+          "linea911": 0,
           "radio": 0,
           "videovigilancia": 0,
           "fechaOrden": "2024-10"
@@ -315,6 +327,7 @@
           "persecucion": 0,
           "codigo107": 0,
           "whatsapp": 0,
+          "linea911": 0,
           "radio": 0,
           "videovigilancia": 0,
           "fechaOrden": "2024-11"
@@ -327,6 +340,7 @@
           "persecucion": 0,
           "codigo107": 0,
           "whatsapp": 0,
+          "linea911": 0,
           "radio": 0,
           "videovigilancia": 0,
           "fechaOrden": "2024-12"
@@ -339,6 +353,7 @@
           "persecucion": 0,
           "codigo107": 0,
           "whatsapp": 0,
+          "linea911": 0,
           "radio": 0,
           "videovigilancia": 0,
           "fechaOrden": "2025-01"
@@ -351,8 +366,9 @@
           "persecucion": 85,
           "codigo107": 9,
           "whatsapp": 299,
-          "radio": 0,
-          "videovigilancia": 172,
+          "linea911": 0,
+          "radio": 172,
+          "videovigilancia": 3,
           "fechaOrden": "2025-02"
         },
         {
@@ -363,8 +379,9 @@
           "persecucion": 186,
           "codigo107": 26,
           "whatsapp": 576,
-          "radio": 0,
-          "videovigilancia": 450,
+          "linea911": 0,
+          "radio": 450,
+          "videovigilancia": 306,
           "fechaOrden": "2025-03"
         },
         {
@@ -375,8 +392,9 @@
           "persecucion": 206,
           "codigo107": 25,
           "whatsapp": 788,
-          "radio": 0,
-          "videovigilancia": 125,
+          "linea911": 0,
+          "radio": 125,
+          "videovigilancia": 33,
           "fechaOrden": "2025-04"
         },
         {
@@ -387,8 +405,9 @@
           "persecucion": 231,
           "codigo107": 23,
           "whatsapp": 1189,
-          "radio": 0,
-          "videovigilancia": 139,
+          "linea911": 0,
+          "radio": 139,
+          "videovigilancia": 27,
           "fechaOrden": "2025-05"
         },
         {
@@ -399,8 +418,9 @@
           "persecucion": 335,
           "codigo107": 57,
           "whatsapp": 1504,
-          "radio": 0,
-          "videovigilancia": 236,
+          "linea911": 0,
+          "radio": 236,
+          "videovigilancia": 27,
           "fechaOrden": "2025-06"
         },
         {
@@ -411,8 +431,9 @@
           "persecucion": 513,
           "codigo107": 77,
           "whatsapp": 1872,
-          "radio": 0,
-          "videovigilancia": 331,
+          "linea911": 0,
+          "radio": 331,
+          "videovigilancia": 16,
           "fechaOrden": "2025-07"
         },
         {
@@ -423,8 +444,9 @@
           "persecucion": 672,
           "codigo107": 110,
           "whatsapp": 2947,
-          "radio": 0,
-          "videovigilancia": 444,
+          "linea911": 0,
+          "radio": 444,
+          "videovigilancia": 18,
           "fechaOrden": "2025-08"
         },
         {
@@ -435,8 +457,9 @@
           "persecucion": 708,
           "codigo107": 140,
           "whatsapp": 3121,
-          "radio": 0,
-          "videovigilancia": 556,
+          "linea911": 0,
+          "radio": 556,
+          "videovigilancia": 9,
           "fechaOrden": "2025-09"
         },
         {
@@ -447,8 +470,9 @@
           "persecucion": 716,
           "codigo107": 194,
           "whatsapp": 3805,
-          "radio": 0,
-          "videovigilancia": 570,
+          "linea911": 0,
+          "radio": 570,
+          "videovigilancia": 7,
           "fechaOrden": "2025-10"
         },
         {
@@ -459,8 +483,9 @@
           "persecucion": 794,
           "codigo107": 172,
           "whatsapp": 4535,
-          "radio": 0,
-          "videovigilancia": 527,
+          "linea911": 0,
+          "radio": 527,
+          "videovigilancia": 12,
           "fechaOrden": "2025-11"
         },
         {
@@ -471,8 +496,9 @@
           "persecucion": 822,
           "codigo107": 216,
           "whatsapp": 4807,
-          "radio": 0,
-          "videovigilancia": 575,
+          "linea911": 0,
+          "radio": 575,
+          "videovigilancia": 5,
           "fechaOrden": "2025-12"
         },
         {
@@ -483,8 +509,9 @@
           "persecucion": 854,
           "codigo107": 151,
           "whatsapp": 4632,
-          "radio": 0,
-          "videovigilancia": 462,
+          "linea911": 0,
+          "radio": 462,
+          "videovigilancia": 11,
           "fechaOrden": "2026-01"
         },
         {
@@ -495,8 +522,9 @@
           "persecucion": 894,
           "codigo107": 176,
           "whatsapp": 4626,
-          "radio": 0,
-          "videovigilancia": 519,
+          "linea911": 0,
+          "radio": 519,
+          "videovigilancia": 2,
           "fechaOrden": "2026-02"
         },
         {
@@ -507,8 +535,9 @@
           "persecucion": 1027,
           "codigo107": 206,
           "whatsapp": 5317,
-          "radio": 0,
-          "videovigilancia": 557,
+          "linea911": 0,
+          "radio": 557,
+          "videovigilancia": 12,
           "fechaOrden": "2026-03"
         },
         {
@@ -519,8 +548,9 @@
           "persecucion": 938,
           "codigo107": 221,
           "whatsapp": 5182,
-          "radio": 0,
-          "videovigilancia": 496,
+          "linea911": 0,
+          "radio": 496,
+          "videovigilancia": 10,
           "fechaOrden": "2026-04"
         },
         {
@@ -531,8 +561,9 @@
           "persecucion": 845,
           "codigo107": 251,
           "whatsapp": 5248,
-          "radio": 0,
-          "videovigilancia": 555,
+          "linea911": 0,
+          "radio": 555,
+          "videovigilancia": 12,
           "fechaOrden": "2026-05"
         },
         {
@@ -543,8 +574,9 @@
           "persecucion": 839,
           "codigo107": 250,
           "whatsapp": 5074,
-          "radio": 0,
-          "videovigilancia": 505,
+          "linea911": 0,
+          "radio": 505,
+          "videovigilancia": 14,
           "fechaOrden": "2026-06"
         },
         {
@@ -555,8 +587,9 @@
           "persecucion": 921,
           "codigo107": 267,
           "whatsapp": 5490,
-          "radio": 0,
-          "videovigilancia": 565,
+          "linea911": 0,
+          "radio": 565,
+          "videovigilancia": 17,
           "fechaOrden": "2026-07"
         },
         {
@@ -567,8 +600,9 @@
           "persecucion": 1320,
           "codigo107": 351,
           "whatsapp": 8442,
-          "radio": 0,
-          "videovigilancia": 620,
+          "linea911": 0,
+          "radio": 620,
+          "videovigilancia": 12,
           "fechaOrden": "2026-08"
         },
         {
@@ -579,8 +613,9 @@
           "persecucion": 1404,
           "codigo107": 400,
           "whatsapp": 9231,
-          "radio": 0,
-          "videovigilancia": 604,
+          "linea911": 0,
+          "radio": 604,
+          "videovigilancia": 14,
           "fechaOrden": "2026-09"
         },
         {
@@ -591,9 +626,23 @@
           "persecucion": 1467,
           "codigo107": 463,
           "whatsapp": 9785,
-          "radio": 591,
-          "videovigilancia": 616,
+          "linea911": 591,
+          "radio": 616,
+          "videovigilancia": 16,
           "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "totalAlertas": 13173,
+          "prevencion": 10573,
+          "persecucion": 1661,
+          "codigo107": 939,
+          "whatsapp": 9266,
+          "linea911": 3268,
+          "radio": 627,
+          "videovigilancia": 12,
+          "fechaOrden": "2026-11"
         }
       ],
       "metadata": {
@@ -607,6 +656,7 @@
           "persecucion",
           "codigo107",
           "whatsapp",
+          "linea911",
           "radio",
           "videovigilancia"
         ],
@@ -621,7 +671,7 @@
         {
           "2024": 6,
           "2025": 919,
-          "2026": 1575,
+          "2026": 1835,
           "tipo": "ALARMA"
         },
         {
@@ -639,7 +689,7 @@
         {
           "2024": 0,
           "2025": 363,
-          "2026": 795,
+          "2026": 976,
           "tipo": "ASISTENCIA A PERSONA"
         },
         {
@@ -651,19 +701,19 @@
         {
           "2024": 0,
           "2025": 0,
-          "2026": 0,
+          "2026": 1,
           "tipo": "COLABORACION A MOVIL"
         },
         {
           "2024": 0,
           "2025": 0,
-          "2026": 1033,
+          "2026": 1363,
           "tipo": "CONSTATADORES"
         },
         {
           "2024": 0,
           "2025": 85,
-          "2026": 520,
+          "2026": 627,
           "tipo": "CONSUMO"
         },
         {
@@ -675,7 +725,7 @@
         {
           "2024": 2,
           "2025": 303,
-          "2026": 486,
+          "2026": 580,
           "tipo": "DAÑO"
         },
         {
@@ -687,13 +737,13 @@
         {
           "2024": 0,
           "2025": 20,
-          "2026": 88,
+          "2026": 138,
           "tipo": "DESAPARICION DE PERSONAS"
         },
         {
           "2024": 0,
           "2025": 5,
-          "2026": 10,
+          "2026": 14,
           "tipo": "DESPERFECTO MECANICO"
         },
         {
@@ -705,25 +755,25 @@
         {
           "2024": 37,
           "2025": 4851,
-          "2026": 16409,
+          "2026": 20335,
           "tipo": "DISTURBIOS"
         },
         {
           "2024": 0,
           "2025": 104,
-          "2026": 79,
+          "2026": 89,
           "tipo": "DROGAS"
         },
         {
           "2024": 2,
           "2025": 405,
-          "2026": 1179,
+          "2026": 1686,
           "tipo": "EMERGENCIA CIVIL"
         },
         {
           "2024": 6,
           "2025": 808,
-          "2026": 2808,
+          "2026": 3764,
           "tipo": "EMERGENCIA DE SALUD (107)"
         },
         {
@@ -735,25 +785,25 @@
         {
           "2024": 1,
           "2025": 17,
-          "2026": 129,
+          "2026": 146,
           "tipo": "ESTAFA"
         },
         {
           "2024": 1,
           "2025": 161,
-          "2026": 359,
+          "2026": 402,
           "tipo": "HURTO"
         },
         {
           "2024": 0,
           "2025": 362,
-          "2026": 913,
+          "2026": 1114,
           "tipo": "INCENDIO"
         },
         {
           "2024": 4,
           "2025": 814,
-          "2026": 2001,
+          "2026": 2434,
           "tipo": "INCIDENTES VIALES"
         },
         {
@@ -765,7 +815,7 @@
         {
           "2024": 15,
           "2025": 1494,
-          "2026": 3783,
+          "2026": 4450,
           "tipo": "ROBO"
         },
         {
@@ -789,61 +839,61 @@
         {
           "2024": 29,
           "2025": 4809,
-          "2026": 12813,
+          "2026": 15076,
           "tipo": "SOLICITUD DE PRESENCIA POLICIAL"
         },
         {
           "2024": 104,
           "2025": 9411,
-          "2026": 19637,
+          "2026": 22208,
           "tipo": "SOSPECHOSO"
         },
         {
           "2024": 1,
           "2025": 7,
-          "2026": 17,
+          "2026": 26,
           "tipo": "SUJETO ARMADO"
         },
         {
           "2024": 0,
           "2025": 226,
-          "2026": 996,
+          "2026": 1120,
           "tipo": "SUJETO EN EL PATIO - SUJETO EN LOS TECHOS"
         },
         {
           "2024": 4,
           "2025": 764,
-          "2026": 1861,
+          "2026": 2078,
           "tipo": "TENTATIVA DE ROBO"
         },
         {
           "2024": 0,
           "2025": 23,
-          "2026": 64,
+          "2026": 70,
           "tipo": "TENTATIVA DE SUICIDIO"
         },
         {
           "2024": 0,
           "2025": 0,
-          "2026": 48,
+          "2026": 55,
           "tipo": "TENTATIVA DE USURPACION"
         },
         {
           "2024": 0,
           "2025": 5,
-          "2026": 18,
+          "2026": 23,
           "tipo": "TIROTEO"
         },
         {
           "2024": 0,
           "2025": 21,
-          "2026": 40,
+          "2026": 44,
           "tipo": "USURPACION"
         },
         {
           "2024": 2,
           "2025": 602,
-          "2026": 1532,
+          "2026": 1712,
           "tipo": "VIOLENCIA"
         }
       ],
@@ -4134,6 +4184,13 @@
         {
           "anio": 2026,
           "mes": "Enero",
+          "tipo": "COLABORACION A MOVIL",
+          "cantidad": 0,
+          "fechaOrden": "2026-01"
+        },
+        {
+          "anio": 2026,
+          "mes": "Enero",
           "tipo": "CONSUMO",
           "cantidad": 18,
           "fechaOrden": "2026-01"
@@ -4353,6 +4410,13 @@
           "mes": "Febrero",
           "tipo": "BOTON DE PANICO",
           "cantidad": 1,
+          "fechaOrden": "2026-02"
+        },
+        {
+          "anio": 2026,
+          "mes": "Febrero",
+          "tipo": "COLABORACION A MOVIL",
+          "cantidad": 0,
           "fechaOrden": "2026-02"
         },
         {
@@ -4583,6 +4647,13 @@
           "anio": 2026,
           "mes": "Marzo",
           "tipo": "BOTON DE PANICO",
+          "cantidad": 0,
+          "fechaOrden": "2026-03"
+        },
+        {
+          "anio": 2026,
+          "mes": "Marzo",
+          "tipo": "COLABORACION A MOVIL",
           "cantidad": 0,
           "fechaOrden": "2026-03"
         },
@@ -4820,6 +4891,13 @@
         {
           "anio": 2026,
           "mes": "Abril",
+          "tipo": "COLABORACION A MOVIL",
+          "cantidad": 0,
+          "fechaOrden": "2026-04"
+        },
+        {
+          "anio": 2026,
+          "mes": "Abril",
           "tipo": "CONSTATADORES",
           "cantidad": 0,
           "fechaOrden": "2026-04"
@@ -5045,6 +5123,13 @@
           "anio": 2026,
           "mes": "Mayo",
           "tipo": "BOTON DE PANICO",
+          "cantidad": 0,
+          "fechaOrden": "2026-05"
+        },
+        {
+          "anio": 2026,
+          "mes": "Mayo",
+          "tipo": "COLABORACION A MOVIL",
           "cantidad": 0,
           "fechaOrden": "2026-05"
         },
@@ -5282,6 +5367,13 @@
         {
           "anio": 2026,
           "mes": "Junio",
+          "tipo": "COLABORACION A MOVIL",
+          "cantidad": 0,
+          "fechaOrden": "2026-06"
+        },
+        {
+          "anio": 2026,
+          "mes": "Junio",
           "tipo": "CONSTATADORES",
           "cantidad": 175,
           "fechaOrden": "2026-06"
@@ -5513,6 +5605,13 @@
         {
           "anio": 2026,
           "mes": "Julio",
+          "tipo": "COLABORACION A MOVIL",
+          "cantidad": 0,
+          "fechaOrden": "2026-07"
+        },
+        {
+          "anio": 2026,
+          "mes": "Julio",
           "tipo": "CONSTATADORES",
           "cantidad": 158,
           "fechaOrden": "2026-07"
@@ -5738,6 +5837,13 @@
           "anio": 2026,
           "mes": "Agosto",
           "tipo": "BOTON DE PANICO",
+          "cantidad": 0,
+          "fechaOrden": "2026-08"
+        },
+        {
+          "anio": 2026,
+          "mes": "Agosto",
+          "tipo": "COLABORACION A MOVIL",
           "cantidad": 0,
           "fechaOrden": "2026-08"
         },
@@ -5975,6 +6081,13 @@
         {
           "anio": 2026,
           "mes": "Septiembre",
+          "tipo": "COLABORACION A MOVIL",
+          "cantidad": 0,
+          "fechaOrden": "2026-09"
+        },
+        {
+          "anio": 2026,
+          "mes": "Septiembre",
           "tipo": "CONSTATADORES",
           "cantidad": 195,
           "fechaOrden": "2026-09"
@@ -6206,6 +6319,13 @@
         {
           "anio": 2026,
           "mes": "Octubre",
+          "tipo": "COLABORACION A MOVIL",
+          "cantidad": 0,
+          "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Octubre",
           "tipo": "CONSTATADORES",
           "cantidad": 209,
           "fechaOrden": "2026-10"
@@ -6405,6 +6525,244 @@
           "tipo": "VIOLENCIA",
           "cantidad": 191,
           "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "ALARMA",
+          "cantidad": 260,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "AMENAZA DE BOMBA",
+          "cantidad": 0,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "ASISTENCIA A PERSONA",
+          "cantidad": 181,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "BOTON DE PANICO",
+          "cantidad": 0,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "COLABORACION A MOVIL",
+          "cantidad": 1,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "CONSTATADORES",
+          "cantidad": 330,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "CONSUMO",
+          "cantidad": 107,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "CONTROL POLICIAL",
+          "cantidad": 0,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "DAÑO",
+          "cantidad": 94,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "DELITO SEXUAL",
+          "cantidad": 0,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "DESAPARICION DE PERSONAS",
+          "cantidad": 50,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "DESPERFECTO MECANICO",
+          "cantidad": 4,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "DISTURBIOS",
+          "cantidad": 3926,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "DROGAS",
+          "cantidad": 10,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "EMERGENCIA CIVIL",
+          "cantidad": 507,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "EMERGENCIA DE SALUD (107)",
+          "cantidad": 956,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "ENGAÑO",
+          "cantidad": 0,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "ESTAFA",
+          "cantidad": 17,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "HURTO",
+          "cantidad": 43,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "INCENDIO",
+          "cantidad": 201,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "INCIDENTES VIALES",
+          "cantidad": 433,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "PEDIDO DE PARADERO",
+          "cantidad": 0,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "ROBO",
+          "cantidad": 667,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "SECUESTRO DE ELEMENTOS",
+          "cantidad": 0,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "SOLICITUD DE PRESENCIA POLICIAL",
+          "cantidad": 2263,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "SOSPECHOSO",
+          "cantidad": 2571,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "SUJETO ARMADO",
+          "cantidad": 9,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "SUJETO EN EL PATIO - SUJETO EN LOS TECHOS",
+          "cantidad": 124,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "TENTATIVA DE ROBO",
+          "cantidad": 217,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "TENTATIVA DE SUICIDIO",
+          "cantidad": 6,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "TENTATIVA DE USURPACION",
+          "cantidad": 7,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "TIROTEO",
+          "cantidad": 5,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "USURPACION",
+          "cantidad": 4,
+          "fechaOrden": "2026-11"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "tipo": "VIOLENCIA",
+          "cantidad": 180,
+          "fechaOrden": "2026-11"
         }
       ],
       "metadata": {
@@ -6673,6 +7031,16 @@
           "adheridos": 194303,
           "porcentajePoblacionObjetivoAdherida": 32.57,
           "fechaOrden": "2026-10"
+        },
+        {
+          "anio": 2026,
+          "mes": "Noviembre",
+          "cantidadBarrios": 234,
+          "poblacion": 795421,
+          "poblacionObjetivo": 596566,
+          "adheridos": 201407,
+          "porcentajePoblacionObjetivoAdherida": 33.76,
+          "fechaOrden": "2026-11"
         }
       ],
       "metadata": {
